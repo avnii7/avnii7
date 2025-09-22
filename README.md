@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hey there, 👋 I'm Avni 
+I'm currently learning **Full-Stack Web Development**. I’m looking to collaborate on projects. I like designing websites and solving problems .
 
 <!--
 **avnii7/avnii7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
